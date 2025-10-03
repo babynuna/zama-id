@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Zama // Encrypted ID Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1> ZAMA // IDENTITY CARD GENERATOR</h1>
+        
+        <div class="input-group">
+            <label for="photo-upload">UPLOAD PROFILE PHOTO</label>
+            <div id="drop-area" class="drop-area">
+                <input type="file" id="photo-upload" accept="image/*" class="file-input">
+                <p>Drag & Drop your image here, or <span>Browse</span></p>
+                <div id="file-name" class="file-name">No file selected</div>
+            </div>
+        </div>
+        
+        <div class="input-group">
+            <label for="user-name">ENTER VERIFICATION NAME</label>
+            <input type="text" id="user-name" placeholder="E.g., JOHN DOE">
+        </div>
+        
+        <button onclick="generateIDCard()">GENERATE // INITIATE VERIFICATION</button>
+
+        <div id="id-card-output">
+            </div>
+        
+        <div id="action-buttons" style="margin-top: 20px; display: none; gap: 10px;">
+            <button id="download-btn" onclick="downloadIDCard()" class="action-btn download-btn">
+                DOWNLOAD ID (.PNG)
+            </button>
+            <button id="share-btn" onclick="shareToTwitter()" class="action-btn share-btn">
+                SHARE TO X/TWITTER
+            </button>
+        </div>
+
+        <div class="footer-note">
+            *This ID Card is generated using Front-end technology (Non-Chain)
+        </div>
+
+    </div>
+
+    <div class="footer-credit">
+        <p>Developed for Zama community | Made with Baby Nuna</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
